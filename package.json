@@ -11,6 +11,6 @@
     "hono": "^4.13.23"
   },
   "devDependencies": {
-    "vercel": "^67.0.0"
+    "vercel": "^68.6.0"
   }
 }
